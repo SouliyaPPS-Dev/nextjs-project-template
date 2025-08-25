@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import PwaRegister from "@/components/pwa-register";
@@ -16,8 +16,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "NextJS Project",
   description: "A Next.js app with PWA, shadcn UI, forms, and actions",
-  themeColor: "#0ea5e9",
   manifest: "/manifest.webmanifest",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0ea5e9",
 };
 
 export default function RootLayout({

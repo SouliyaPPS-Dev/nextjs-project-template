@@ -9,9 +9,8 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
-  experimental: {
-    turbo: {},
-  },
+  // Use supported top-level Turbopack config instead of deprecated experimental.turbo
+  turbopack: {},
 };
 
 export default nextConfig;
